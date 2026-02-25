@@ -18,40 +18,13 @@ if (age > 0 && age <= 18) {
 
 let time = +prompt("Введите время в цифрах");
 if (time >= 0 && time <= 4 || time == 24) {
-    alert(time + " часа ночи.");
+    alert("Это ночь!");
 } else if (time >= 5 && time <= 10) {
-    alert(time + " часов утра");
+    alert("Это утро!");
 } else if (time >= 11 && time <= 17) {
-    if (time == 11) {
-        alert("11 часов дня!")
-    } else if (time == 12) {
-        alert("12 часов дня!")
-    } else if (time == 13) {
-        alert("1 час дня!")
-    } else if (time == 14) {
-        alert("2 часа дня!")
-    } else if (time == 15) {
-        alert("3 часа дня!")
-    } else if (time == 16) {
-        alert("4 часа дня!")
-    } else if (time == 17) {
-        alert("5 часа дня!")
-    }
-
+    alert("Это день!")
 } else if (time >= 18 && time <= 23) {
-    if (time == 18) {
-        alert("6 часов вечера!")
-    } else if (time == 19) {
-        alert("7 часов вечера!")
-    } else if (time == 20) {
-        alert("8 часов вечера!")
-    } else if (time == 21) {
-        alert("9 часов вечера!")
-    } else if (time == 22) {
-        alert("10 часов вечера!")
-    } else if (time == 23) {
-        alert("11 часов вечера!")
-    }
+    alert("Это вечер!")
 } else if (isNaN(time)) {
     alert("Вы ввели не число. Пожалуйста введите число!")
 }
